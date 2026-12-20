@@ -1,4 +1,4 @@
-# LOCVEX — AI-Powered Fault Localization Engine
+<img width="1525" height="1031" alt="Monochrome Developer Fault Analysis Dashboard" src="https://github.com/user-attachments/assets/96cfa088-d239-44ca-9581-127b710fc6db" /># LOCVEX — AI-Powered Fault Localization Engine
 
 **Detect the bug. Trace the cause. Pinpoint the fix.**
 
@@ -9,7 +9,8 @@ LOCVEX is a lightweight, local-first fault localization prototype. It analyzes P
 
   ## LOCVEX Dashboard
 
-![LOCVEX Dark Frontend Dashboard](screenshots/locvex-dashboard.png)
+![LOCVEX Dark Frontend Dashboard](Monochrome Developer Fault Analysis Dashboard.png)
+)
 
 
 The interface uses a minimal black/dark theme with violet accents. No green status indicators are used.
