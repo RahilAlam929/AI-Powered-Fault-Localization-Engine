@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LOCVEX — Fault Localization</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">L</span><span>LOCVEX</span></a>
+    <div class="top-meta"><span class="status-dot"></span> LOCAL ANALYSIS <span class="version">v0.1.0</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">DEVELOPER TOOL / FAULT LOCALIZATION</p>
+      <h1>Find the line.<br><span>Understand the fault.</span></h1>
+      <p class="subhead">Inspect Python source, surface suspicious code, and review evidence-backed recommendations.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="panel editor-panel">
+        <div class="panel-head">
+          <div><span class="step">01</span><strong>Source code</strong></div>
+          <button class="text-button" id="loadExample" type="button">Load example</button>
+        </div>
+        <div class="field-row">
+          <label for="language">LANGUAGE</label>
+          <select id="language"><option value="python">Python</option></select>
+          <span class="hint">Up to 50,000 characters</span>
+        </div>
+        <label class="sr-only" for="code">Paste source code</label>
+        <textarea id="code" spellcheck="false" placeholder="Paste the Python function or file you want to inspect..."></textarea>
+        <div class="editor-foot"><span id="lineCount">0 lines</span><span>Source stays on this machine</span></div>
+      </div>
+
+      <div class="panel context-panel">
+        <div class="panel-head"><div><span class="step">02</span><strong>Issue context</strong></div></div>
+        <label for="issue">REPORTED ISSUE <span class="optional">OPTIONAL</span></label>
+        <textarea class="context-input" id="issue" placeholder="e.g. The function returns an incorrect total for empty input."></textarea>
+        <label for="expected">EXPECTED BEHAVIOR <span class="optional">OPTIONAL</span></label>
+        <textarea class="context-input" id="expected" placeholder="e.g. Return 0 when the list is empty."></textarea>
+        <button class="analyze-button" id="analyze" type="button"><span>Analyze source</span><span>→</span></button>
+        <p class="privacy-note">No code is uploaded to a third-party service. Analysis runs locally in this app.</p>
+      </div>
+    </section>
+
+    <section class="results panel" id="results">
+      <div class="results-head">
+        <div><span class="step">03</span><strong>Analysis results</strong></div>
+        <span class="result-state" id="resultState">WAITING FOR INPUT</span>
+      </div>
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">⌁</div>
+        <h2>Nothing analyzed yet</h2>
+        <p>Add source code above and run an analysis to see potential fault locations.</p>
+      </div>
+      <div class="result-content hidden" id="resultContent">
+        <p class="summary" id="summary"></p>
+        <div class="result-meta" id="resultMeta"></div>
+        <div id="findings"></div>
+      </div>
+    </section>
+    <footer><span>LOCVEX</span><span>Heuristic analysis · Review before applying fixes</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
