@@ -8,7 +8,8 @@ LOCVEX is a lightweight, local-first fault localization prototype. It analyzes P
 
 ## Interface preview
 
-![LOCVEX dark frontend screenshot](screenshots/locvex-dashboard.png)
+![LOCVEX dark frontend screenshot](![Uploading Monochrome Developer Fault Analysis Dashboard.png…]()
+)
 
 The interface uses a minimal black/dark theme with violet accents. No green status indicators are used.
 
