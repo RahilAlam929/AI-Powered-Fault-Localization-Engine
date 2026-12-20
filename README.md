@@ -6,10 +6,11 @@ LOCVEX is a lightweight, local-first fault localization prototype. It analyzes P
 
 > **Current scope:** v0.1.0 is a heuristic static-analysis prototype, not a trained AI model. A finding is a lead for developer review, not proof that a line is the root cause. It currently supports Python only.
 
-## Interface preview
 
-![LOCVEX dark frontend screenshot](![Uploading Monochrome Developer Fault Analysis Dashboard.png…]()
-)
+  ## LOCVEX Dashboard
+
+![LOCVEX Dark Frontend Dashboard](screenshots/locvex-dashboard.png)
+
 
 The interface uses a minimal black/dark theme with violet accents. No green status indicators are used.
 
