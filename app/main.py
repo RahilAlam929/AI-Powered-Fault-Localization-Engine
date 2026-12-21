@@ -113,7 +113,7 @@ def _python_findings(code: str) -> list[Finding]:
                 confidence=60,
             ))
 
-    # Stable unique findings by (line, title).
+    
     unique = {}
     for item in findings:
         unique[(item.line, item.title)] = item
